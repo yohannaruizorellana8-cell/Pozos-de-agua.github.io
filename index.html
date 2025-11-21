@@ -1,0 +1,156 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pozos de Agua Potable - Catálogo</title>
+  <meta name="description" content="Pozos de agua potable a domicilio. Pozos de 2" (Bs 10.000) y 40" de 70 m (Bs 20.000). Pide por WhatsApp." />
+  <style>
+    :root{--accent:#0ea5a4;--bg:#f7f7fb;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%,var(--bg) 100%)}
+    .container{max-width:1100px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:clamp(20px,3.5vw,32px)}
+    p.lead{margin:6px 0 0;color:var(--muted)}.hero{background:linear-gradient(90deg,rgba(14,165,164,0.06),rgba(125,211,252,0.03));padding:22px;border-radius:14px;margin-top:18px;display:flex;gap:18px;align-items:center}
+.hero .left{flex:1}
+.cta{margin-top:14px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn-primary{background:var(--accent);color:white}
+.btn-outline{border:2px solid var(--accent);color:var(--accent);background:transparent}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06);overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:14px;flex:1;display:flex;flex-direction:column}
+.price{font-weight:800;font-size:18px;color:#063741}
+.desc{color:var(--muted);margin:8px 0 14px;flex:1}
+.card-actions{display:flex;gap:8px}
+
+footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}
+
+@media (max-width:600px){.hero{flex-direction:column;align-items:flex-start}.logo{width:56px;height:56px}}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PZ</div>
+        <div>
+          <h1>Pozos Potables a Domicilio</h1>
+          <p class="lead">Soluciones rápidas y seguras para agua en tu hogar o comunidad.</p>
+        </div>
+      </div>
+      <div>
+        <a href="https://wa.me/59171146670" target="_blank" class="btn btn-outline">Pedir por WhatsApp</a>
+      </div>
+    </header><section class="hero">
+  <div class="left">
+    <h2 style="margin:0 0 6px">Catálogo de Pozos</h2>
+    <p style="margin:0;color:var(--muted)">Elige el pozo que necesitas. Entregamos e instalamos a domicilio. Consulta y reserva por WhatsApp.</p>
+
+    <div class="cta">
+      <a class="btn btn-primary" href="https://wa.me/59171146670?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20pozos%20de%20agua" target="_blank">Pedir ahora por WhatsApp</a>
+      <a class="btn" style="margin-left:10px" href="#catalogo">Ver catálogo</a>
+    </div>
+  </div>
+  <div style="width:220px;flex-shrink:0">
+    <img src="https://i.postimg.cc/q7Hmm0MT/Screenshot-20251120-214213.jpg" alt="Pozos de agua" style="width:100%;border-radius:10px;display:block;object-fit:cover">
+  </div>
+</section>
+
+<main id="catalogo">
+  <div style="margin-top:18px;display:flex;align-items:center;justify-content:space-between">
+    <h3 style="margin:0">Nuestros modelos</h3>
+    <p style="margin:0;color:var(--muted)">Precios indicativos. Incluye entrega a domicilio.</p>
+  </div>
+
+  <div class="grid" style="margin-top:14px">
+    <!-- Card 1: Pozo 2 pulgadas -->
+    <article class="card">
+      <img src="https://i.postimg.cc/J7YPfjzw/Screenshot-20251120-214145.jpg" alt="Pozo de 2 pulgadas">
+      <div class="card-body">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <strong>Pozo de 2 pulgadas</strong>
+            <div style="color:var(--muted);font-size:13px">Ideal para uso doméstico y pequeña comunidad</div>
+          </div>
+          <div class="price">Bs 10,000</div>
+        </div>
+
+        <p class="desc">Pozo potable de 2" pensado para suministro doméstico. Incluye perforación, filtro básico y entrega a domicilio. Perfecto para casas o pequeñas necesidades.</p>
+
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://wa.me/59171146670?text=Hola%2C%20quiero%20pedir%20el%20pozo%20de%202%20pulgadas%20(Bs%2010.000)%20.%20%C2%BFQu%C3%A9%20incluye%3F" target="_blank">Pedir por WhatsApp</a>
+          <a class="btn btn-outline" href="#" onclick="alert('Incluye: perforación, tubería de 2\" (según modelo), filtro básico y entrega a domicilio.');return false;">Ver más</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2: Pozo 40 pulgadas 70m -->
+    <article class="card">
+      <img src="https://i.postimg.cc/q7GGj35b/Screenshot-20251120-214135.jpg" alt="Pozo de 40 pulgadas 70m">
+      <div class="card-body">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <strong>Pozo de 40 pulgadas (70 m)</strong>
+            <div style="color:var(--muted);font-size:13px">Para grandes necesidades o proyectos</div>
+          </div>
+          <div class="price">Bs 20,000</div>
+        </div>
+
+        <p class="desc">Pozo de 40" con profundidad hasta 70 m, ideal para comunidades grandes, riego o proyectos que requieren mayor caudal. Incluye perforación profunda y entrega a domicilio.</p>
+
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://wa.me/59171146670?text=Hola%2C%20quiero%20pedir%20el%20pozo%20de%2040%20pulgadas%20(70m)%20(Bs%2020.000)%20.%20%C2%BFQu%C3%A9%20plazos%20y%20requisitos%20hay%3F" target="_blank">Pedir por WhatsApp</a>
+          <a class="btn btn-outline" href="#" onclick="alert('Incluye: perforaci\u00f3n hasta 70 m (seg%C3%BAn suelo), tuber%C3%ADa de gran calibre, pruebas de caudal y entrega a domicilio.');return false;">Ver más</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3: Servicio adicional -->
+    <article class="card">
+      <img src="https://i.postimg.cc/m2PYxqtn/IMG-20251120-WA0001.jpg" alt="Instalación y mantenimiento">
+      <div class="card-body">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <strong>Instalación y mantenimiento</strong>
+            <div style="color:var(--muted);font-size:13px">Servicio técnico a domicilio</div>
+          </div>
+          <div class="price">Precio según servicio</div>
+        </div>
+
+        <p class="desc">Instalamos bombas, realizamos mantenimiento anual y análisis básico del agua. Podemos cotizar según la localidad y la complejidad del trabajo.</p>
+
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://wa.me/59171146670?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20instalaci%C3%B3n%20y%20mantenimiento" target="_blank">Contactar por WhatsApp</a>
+          <a class="btn btn-outline" href="#" onclick="alert('Te enviaremos una cotizaci\u00f3n personalizada por WhatsApp.');return false;">Cotizar</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <section style="margin-top:20px;background:linear-gradient(180deg,rgba(14,165,164,0.03),transparent);padding:14px;border-radius:10px">
+    <h4 style="margin:0 0 6px">¿Cómo funciona?</h4>
+    <ol style="margin:0 0 0 18px;color:var(--muted)">
+      <li>Contáctanos por WhatsApp y dinos qué modelo quieres.</li>
+      <li>Coordinamos visita para confirmar ubicación y condiciones del terreno.</li>
+      <li>Realizamos la perforación, instalación y pruebas. Entrega a domicilio incluida.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <p>Pide por WhatsApp: <a href="https://wa.me/59171146670" target="_blank">+591 71146670</a> • Atención a domicilio • Hecho con cuidado</p>
+  <p style="font-size:12px;color:var(--muted)">*Precios referenciales. El precio final puede variar según condiciones del terreno y distancia. Contáctanos para una cotización exacta.</p>
+</footer>
+
+  </div></body>
+</html>
